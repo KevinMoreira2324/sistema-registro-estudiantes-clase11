@@ -86,3 +86,9 @@ Resultado esperado:
 - Nombre: Kevin Andres Moreira Vincenti
 - Carrera: Ingeniería Informática
 - Semestre: Quinto
+
+## Próximas mejoras
+
+- Guardar las tareas en un archivo para que no se pierdan al cerrar el programa.
+- Validar que la tarea no se agregue vacía.
+- Agregar la opción de marcar una tarea como completada.
